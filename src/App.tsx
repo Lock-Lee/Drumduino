@@ -51,7 +51,7 @@ export function App() {
   return (
     <div className="app" onPointerDown={() => engine.resume()}>
       <header className="topbar">
-        <div className="brand"><Logo />DrumDuino</div>
+        <div className="brand"><Logo />Drumly</div>
         <nav className="nav" aria-label={t("เมนูหลัก")}>
           {tabs.map((t) => (
             <button key={t.id} type="button" aria-current={tab === t.id ? 'page' : undefined} onClick={() => setTab(t.id)}>

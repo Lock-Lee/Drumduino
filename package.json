@@ -1,9 +1,9 @@
 {
-  "name": "drumduino",
-  "productName": "DrumDuino",
+  "name": "drumly",
+  "productName": "Drumly",
   "version": "1.0.0",
-  "description": "แอปกลองไฟฟ้าที่ต่อกับ Arduino — เพิ่มเสียงให้แต่ละชิ้นได้",
-  "author": "DrumDuino",
+  "description": "Drumly — electronic drum kit app for Arduino, MIDI and iPhone pads",
+  "author": "Thirawut Khanpan",
   "license": "UNLICENSED",
   "main": "electron/main.cjs",
   "type": "module",
@@ -18,7 +18,7 @@
   },
   "build": {
     "appId": "com.drumduino.app",
-    "productName": "DrumDuino",
+    "productName": "Drumly",
     "directories": {
       "output": "release",
       "buildResources": "build"
@@ -58,7 +58,7 @@
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
-      "shortcutName": "DrumDuino"
+      "shortcutName": "Drumly"
     },
     "linux": {
       "target": [
@@ -68,8 +68,9 @@
       "category": "Audio"
     },
     "dmg": {
-      "title": "DrumDuino ${version}"
-    }
+      "title": "Drumly ${version}"
+    },
+    "artifactName": "${productName}-${version}-${arch}.${ext}"
   },
   "devDependencies": {
     "@fontsource/bai-jamjuree": "^5.1.0",

@@ -1,4 +1,4 @@
-// Web Serial link to the DrumDuino firmware.
+// Web Serial link to the Drumly firmware.
 // Protocol (text lines, 115200 baud):
 //   board → app:  "I DRUMDUINO <version> <channels>"   (hello / info)
 //                 "H <channel> <velocity> [R]"          (a hit, velocity 1–127; R = rim zone)

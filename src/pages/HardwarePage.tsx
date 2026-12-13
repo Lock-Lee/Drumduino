@@ -31,7 +31,7 @@ export function HardwarePage() {
 
           {hw.mode === 'serial' ? (
             <>
-              {!hw.serialSupported && <div className="alert">{t("ระบบนี้ไม่รองรับการเชื่อมต่อแบบ Serial กรุณาใช้แอป DrumDuino หรือเบราว์เซอร์ Chrome หรือ Edge")}</div>}
+              {!hw.serialSupported && <div className="alert">{t("ระบบนี้ไม่รองรับการเชื่อมต่อแบบ Serial กรุณาใช้แอป Drumly หรือเบราว์เซอร์ Chrome หรือ Edge")}</div>}
               <div className="row">
                 {hw.serialStatus === 'connected' ? (
                   <button type="button" className="btn" onClick={() => void hw.disconnectSerial()}>{t("ตัดการเชื่อมต่อ")}</button>

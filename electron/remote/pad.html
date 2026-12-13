@@ -6,11 +6,11 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="DrumDuino">
+<meta name="apple-mobile-web-app-title" content="Drumly">
 <meta name="theme-color" content="#0b0c10">
 <link rel="apple-touch-icon" href="/icon.png">
 <link rel="manifest" href="/manifest.json">
-<title>DrumDuino Pads</title>
+<title>Drumly Pads</title>
 <style>
   :root { --bg: #0b0c10; --text: #eceef3; --muted: #8b90a0; --ok: #4ade80; --bad: #ff8a80; }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -101,7 +101,7 @@
 </head>
 <body>
 <header>
-  <span class="dot" id="dot"></span><b>DrumDuino</b><span id="kit"></span>
+  <span class="dot" id="dot"></span><b>Drumly</b><span id="kit"></span>
   <span class="sp"></span><span id="lat"></span>
 </header>
 <div id="stage"></div>
@@ -110,8 +110,8 @@
 <script>
 (() => {
   const TXT = {
-    th: { connecting: 'กำลังเชื่อมต่อกับ DrumDuino…', lost: 'หลุดการเชื่อมต่อ กำลังต่อใหม่…', hint: 'ตรวจว่าเปิดแอป DrumDuino อยู่ และอยู่ใน Wi-Fi เดียวกัน', turn: 'หมุนโทรศัพท์เป็นแนวนอน', pedal: 'HH Pedal' },
-    en: { connecting: 'Connecting to DrumDuino…', lost: 'Connection lost, reconnecting…', hint: 'Check the DrumDuino app is open and on the same Wi-Fi', turn: 'Turn your phone sideways', pedal: 'HH Pedal' }
+    th: { connecting: 'กำลังเชื่อมต่อกับ Drumly…', lost: 'หลุดการเชื่อมต่อ กำลังต่อใหม่…', hint: 'ตรวจว่าเปิดแอป Drumly อยู่ และอยู่ใน Wi-Fi เดียวกัน', turn: 'หมุนโทรศัพท์เป็นแนวนอน', pedal: 'HH Pedal' },
+    en: { connecting: 'Connecting to Drumly…', lost: 'Connection lost, reconnecting…', hint: 'Check the Drumly app is open and on the same Wi-Fi', turn: 'Turn your phone sideways', pedal: 'HH Pedal' }
   };
   const SHORT = { crash: 'Crash', hihat: 'Hi-Hat', ride: 'Ride', tom1: 'Tom 1', tom2: 'Tom 2', floor: 'Floor', snare: 'Snare', kick: 'Kick' };
   let L = TXT.th, lang = 'th';

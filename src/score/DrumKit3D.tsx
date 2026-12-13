@@ -91,7 +91,7 @@ function headTex(logo: boolean) {
       g.font = 'bold 64px "Bai Jamjuree", system-ui, sans-serif';
       g.textAlign = 'center';
       g.textBaseline = 'middle';
-      g.fillText('DrumDuino', 256, 220);
+      g.fillText('Drumly', 256, 220);
       g.fillStyle = '#000';
       g.beginPath();
       g.arc(330, 360, 52, 0, Math.PI * 2);

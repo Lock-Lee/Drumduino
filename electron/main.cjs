@@ -1,9 +1,12 @@
-// DrumDuino — Electron main process
+// Drumly — Electron main process
 const { app, BrowserWindow, ipcMain, shell, screen } = require('electron');
 const path = require('path');
 const fs = require('fs');
 const { createRemote } = require('./remote.cjs');
 const { createLicenseStore } = require('./license.cjs');
+
+// Renamed from DrumDuino: keep using the old data folder so scores, kits and settings stay.
+app.setPath('userData', path.join(app.getPath('appData'), 'DrumDuino'));
 
 let licenseStore = null;
 const license = () => (licenseStore ??= createLicenseStore(app.getPath('userData')));
@@ -65,7 +68,7 @@ function createWindow() {
     minWidth: 980,
     minHeight: 640,
     backgroundColor: '#0F1012',
-    title: 'DrumDuino',
+    title: 'Drumly',
     icon: path.join(__dirname, '..', 'build', 'icon.png'),
     webPreferences: {
       preload: path.join(__dirname, 'preload.cjs'),
@@ -127,12 +130,12 @@ function createWindow() {
       // always the same spot on the main display, so OBS can crop it out of an application capture
       const d = screen.getPrimaryDisplay().bounds;
       mainWindow.setContentBounds({ x: d.x + r.x, y: d.y + r.y, width: r.w, height: r.h });
-      mainWindow.setTitle('DrumDuino Rec');
+      mainWindow.setTitle('Drumly Rec');
     } else {
       mainWindow.setMinimumSize(980, 640);
       if (normalBounds) mainWindow.setBounds(normalBounds);
       normalBounds = null;
-      mainWindow.setTitle('DrumDuino');
+      mainWindow.setTitle('Drumly');
     }
     return true;
   });

@@ -1,4 +1,4 @@
-// Offline license keys for DrumDuino (Ed25519, same scheme as the seller's other products).
+// Offline license keys for Drumly (Ed25519, same scheme as the seller's other products).
 // Key format: DD1.<base64url(JSON)>.<base64url(signature over "DD1.<payload>")>
 // The key is stored in <userData>/license.txt after activation.
 const { createPublicKey, verify } = require('node:crypto');
@@ -12,7 +12,7 @@ const PUBLIC_KEY = '-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAU1hrXyEML2/A8a64
 
 function verifyKey(key, now = new Date()) {
   const parts = String(key || '').trim().split('.');
-  if (parts.length !== 3 || parts[0] !== PREFIX) return { valid: false, reason: 'not a DrumDuino license key' };
+  if (parts.length !== 3 || parts[0] !== PREFIX) return { valid: false, reason: 'not a Drumly license key' };
   let ok = false;
   try {
     ok = verify(null, Buffer.from(`${parts[0]}.${parts[1]}`), createPublicKey(PUBLIC_KEY), Buffer.from(parts[2], 'base64url'));

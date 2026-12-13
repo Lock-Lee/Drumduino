@@ -34,7 +34,7 @@ export function RemoteCard() {
       {hw.remoteOn && (
         <>
           {err ? (
-            <div className="alert">{err === 'port' ? t("พอร์ต 8765 ถูกใช้อยู่ ลองปิดแอป DrumDuino ตัวอื่นแล้วเปิดใหม่") : err}</div>
+            <div className="alert">{err === 'port' ? t("พอร์ต 8765 ถูกใช้อยู่ ลองปิดแอป Drumly ตัวอื่นแล้วเปิดใหม่") : err}</div>
           ) : !hw.remoteInfo ? (
             <span className="faint">{t("กำลังเปิด…")}</span>
           ) : !url ? (
@@ -64,7 +64,7 @@ export function RemoteCard() {
             </div>
           )}
           <span className="faint" style={{ fontSize: 12 }}>
-            {t("ครั้งแรก macOS อาจถามว่าจะให้ DrumDuino รับการเชื่อมต่อเข้ามาไหม ให้กด “อนุญาต”")}
+            {t("ครั้งแรก macOS อาจถามว่าจะให้ Drumly รับการเชื่อมต่อเข้ามาไหม ให้กด “อนุญาต”")}
           </span>
         </>
       )}

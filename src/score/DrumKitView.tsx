@@ -181,7 +181,7 @@ export function DrumKitView({ kit }: { kit: Kit }) {
         <circle cx="323" cy="168" r="66" fill="url(#kv-shell)" stroke="#0b0b0d" strokeWidth="2" />
         <circle cx="323" cy="168" r="57" fill="#1b1c20" stroke="#c9ccd3" strokeOpacity=".5" strokeWidth="3" />
         <circle data-glow="kick" cx="323" cy="168" r="57" fill="var(--accent)" opacity="0" />
-        <text x="323" y="173" className="kv-label kv-kick">DrumDuino</text>
+        <text x="323" y="173" className="kv-label kv-kick">Drumly</text>
       </g>
       <text x="323" y="248" className="kv-label">{PAD_LABEL.kick}</text>
 

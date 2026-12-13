@@ -1,4 +1,4 @@
-// DrumDuino — iPhone / iPad as wireless drum pads.
+// Drumly — iPhone / iPad as wireless drum pads.
 // The app serves a pad page on the local network; the phone opens it in Safari and every tap is
 // sent over a WebSocket straight into the app's sound engine (same path as the Arduino).
 // Plain Node http + a minimal WebSocket implementation, so nothing extra has to be packaged.

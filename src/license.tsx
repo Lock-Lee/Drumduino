@@ -5,7 +5,7 @@ import { engine } from './audio/engine';
 import { t } from './i18n';
 
 export const TRIAL_MINUTES = 20;
-export const PURCHASE_URL = 'https://locklee.gumroad.com/l/drumduino';
+export const PURCHASE_URL = 'https://locklee.gumroad.com/l/drumly';
 const START_KEY = 'drumduino.trialStart';
 
 type Status = { valid: true; name: string; plan?: string } | { valid: false; reason: string };
