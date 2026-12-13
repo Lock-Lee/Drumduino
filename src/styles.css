@@ -430,3 +430,14 @@ body.rec-mode .pr-main.lanes-variant .pr-sheet-head { display: none; }
 .remote-qr { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
 .remote-qr img { border-radius: 10px; background: #fff; padding: 6px; flex: none; }
 .remote-qr ol { flex: 1 1 160px; }
+
+/* trial / license */
+.trial-pill { padding: 8px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; border: 1px solid var(--accent); background: rgba(242,169,59,.12); color: var(--accent); min-height: 36px; cursor: pointer; }
+.trial-pill:hover { background: rgba(242,169,59,.22); }
+.license-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.6); display: flex; align-items: center; justify-content: center; z-index: 1000; padding: 16px; }
+.license-dialog { width: min(520px, 100%); background: var(--surface); border: 1px solid var(--line-2); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 12px; color: var(--text); }
+.license-dialog h2 { margin: 0; font-size: 20px; }
+.license-key { min-height: 96px; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; resize: vertical; word-break: break-all; }
+.license-error { color: #F87171; margin: 0; font-size: 14px; }
+.license-actions { display: flex; align-items: center; gap: 8px; margin-top: 4px; }
+.license-actions .spacer { flex: 1; }

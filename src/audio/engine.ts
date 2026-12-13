@@ -19,6 +19,8 @@ export interface PlayOpts {
 class Engine {
   readonly ctx: AudioContext;
   private master: GainNode;
+  /** Trial gate: 0 silences everything after the trial session ends. */
+  private gate: GainNode;
   private buffers = new Map<string, AudioBuffer>();
   private loading = new Map<string, Promise<AudioBuffer | null>>();
   private rr = new Map<string, number>();
@@ -36,7 +38,13 @@ class Engine {
     limiter.release.value = 0.1;
     this.master = this.ctx.createGain();
     this.master.gain.value = 0.8;
-    this.master.connect(limiter).connect(this.ctx.destination);
+    this.gate = this.ctx.createGain();
+    this.master.connect(this.gate).connect(limiter).connect(this.ctx.destination);
+  }
+
+  /** Silence (true) or restore (false) all output — used when a trial session ends. */
+  setLocked(locked: boolean) {
+    this.gate.gain.setTargetAtTime(locked ? 0 : 1, this.ctx.currentTime, 0.02);
   }
 
   async loadBuiltins(): Promise<void> {

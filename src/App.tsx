@@ -8,6 +8,7 @@ import { LibraryPage } from './pages/LibraryPage';
 import { HardwarePage } from './pages/HardwarePage';
 import { PracticePage } from './pages/PracticePage';
 import { engine } from './audio/engine';
+import { TrialBar } from './license';
 
 import { lang, setLang, t } from './i18n';
 
@@ -59,6 +60,7 @@ export function App() {
           ))}
         </nav>
         <div className="spacer" />
+        <TrialBar />
         <StatusPill />
         <div className="seg lang-switch" role="group" aria-label="Language / ภาษา">
           <button type="button" aria-pressed={lang === 'th'} onClick={() => lang !== 'th' && setLang('th')}>ไทย</button>

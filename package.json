@@ -1,7 +1,7 @@
 {
   "name": "drumduino",
   "productName": "DrumDuino",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "แอปกลองไฟฟ้าที่ต่อกับ Arduino — เพิ่มเสียงให้แต่ละชิ้นได้",
   "author": "DrumDuino",
   "license": "UNLICENSED",

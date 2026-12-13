@@ -3,6 +3,12 @@ const { app, BrowserWindow, ipcMain, shell, screen } = require('electron');
 const path = require('path');
 const fs = require('fs');
 const { createRemote } = require('./remote.cjs');
+const { createLicenseStore } = require('./license.cjs');
+
+let licenseStore = null;
+const license = () => (licenseStore ??= createLicenseStore(app.getPath('userData')));
+ipcMain.handle('license:status', () => license().status());
+ipcMain.handle('license:activate', (_e, key) => license().activate(key));
 
 // Drum score files (MIDI / MusicXML) the app picks up by itself on start.
 function scoreDirs() {

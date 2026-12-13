@@ -428,4 +428,12 @@ export const EN: Record<string, string> = {
   "การเชื่อมต่อกับบอร์ดขาดหาย: ": "Lost the connection to the board: ",
   "เชื่อมต่อไม่สำเร็จ: ": "Couldn't connect: ",
   "ไม่สามารถเปิดใช้ MIDI ได้: ": "Couldn't start MIDI: ",
+  "ใส่ license key": "Enter license key",
+  "วาง key ที่ได้รับทางอีเมลหลังสั่งซื้อ": "Paste the key you received by email after purchase.",
+  "license key ไม่ถูกต้อง ({0})": "That license key didn't work ({0})",
+  "ซื้อ license": "Buy a license",
+  "เปิดใช้งาน": "Activate",
+  "เหลือ {0} นาที": "{0} min left",
+  "หมดเวลาทดลองของรอบนี้": "Trial session over",
+  "รุ่นทดลองเล่นได้ครั้งละ {0} นาที ปิดแล้วเปิดแอปใหม่เพื่อเล่นต่อ หรือใส่ license key เพื่อเล่นได้ไม่จำกัด": "The trial plays for {0} minutes per session. Restart the app to keep playing, or enter a license key for unlimited play.",
 };

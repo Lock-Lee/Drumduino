@@ -2,6 +2,12 @@ const { contextBridge, ipcRenderer } = require('electron');
 
 contextBridge.exposeInMainWorld('drumduino', {
   isElectron: true,
+  licenseStatus() {
+    return ipcRenderer.invoke('license:status');
+  },
+  activateLicense(key) {
+    return ipcRenderer.invoke('license:activate', key);
+  },
   platform: process.platform,
   onSerialPorts(cb) {
     const listener = (_e, ports) => cb(ports);

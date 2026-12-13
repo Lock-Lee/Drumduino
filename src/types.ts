@@ -111,6 +111,8 @@ declare global {
     drumduino?: {
       isElectron: boolean;
       platform: string;
+      licenseStatus?(): Promise<{ valid: true; name: string; plan?: string } | { valid: false; reason: string }>;
+      activateLicense?(key: string): Promise<{ valid: true; name: string; plan?: string } | { valid: false; reason: string }>;
       onSerialPorts(cb: (ports: PortInfo[]) => void): () => void;
       chooseSerialPort(portId: string): Promise<boolean>;
       listMyScores?(): Promise<{ name: string; key: string; data: string }[]>;
